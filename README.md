@@ -7,7 +7,7 @@
 Software Engineering student at **Thuyloi University**, focused on **Frontend & Full-Stack Web Development**<br/>
 with clean, responsive UI/UX and practical engineering.
 
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/tiennguyen394)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/nashorvn/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nguyen-tien)
 
 </div>
