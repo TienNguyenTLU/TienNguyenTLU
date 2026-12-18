@@ -31,11 +31,6 @@ with clean, responsive UI/UX and practical engineering.
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-### 🖥️ Desktop & Workflow
-
-<img src="https://skillicons.dev/icons?i=rust,tauri,electron,vercel,postman&perline=9" alt="Rust, Tauri, Electron, Vercel, Postman" />
-
-</div>
 
 ---
 
